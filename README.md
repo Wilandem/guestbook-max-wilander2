@@ -1,1 +1,2 @@
-*Replace with your own content, instructions in `Exercise.md`*
+Glad fredag fellows
+H. Max
